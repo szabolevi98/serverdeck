@@ -128,6 +128,6 @@ Nyelvek: magyar, angol, német, spanyol és francia.
 
 ## Képek (play/ mappa)
 
-- `icon-512.png` – alkalmazásikon, 512×512
+- `icon-512.png` – alkalmazásikon, 512×512, az `assets/icon/icon.svg`-ből
 - `feature-graphic.png` – kiemelt kép, 1024×500
 - `screenshots/*.png` – 8 telefonos képernyőkép, 1080×1920 (9:16), felirattal, a fájlnév elején a sorrend
